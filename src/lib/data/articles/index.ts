@@ -2,6 +2,7 @@ import type { Article } from "./types";
 import type { Locale } from "@/lib/i18n/locales";
 import { defaultLocale } from "@/lib/i18n/locales";
 import { getArticleLocaleContent } from "./locales";
+import { article as askHnGoogleDisabledMyCompanysBillingMailOutOfTheB20261218 } from "./ask-hn-google-disabled-my-companys-billing-mail-out-of-the-b-2026-12-18";
 import { article as developersAreAttachedToToolsBecauseToolsEncodeTrust20260807 } from "./developers-are-attached-to-tools-because-tools-encode-trust-2026-08-07";
 import { article as forwardDeployedEngineersEnterpriseAi20260731 } from "./forward-deployed-engineers-enterprise-ai-2026-07-31";
 import { article as anthropicReliabilityEngineering } from "./anthropic-reliability-engineering";
@@ -30,6 +31,7 @@ import { article as aiCodingToolsAdoption } from "./ai-coding-tools-adoption";
 export type { Article, ArticleLocaleContent } from "./types";
 
 export const articles: Article[] = [
+  askHnGoogleDisabledMyCompanysBillingMailOutOfTheB20261218,
   developersAreAttachedToToolsBecauseToolsEncodeTrust20260807,
   forwardDeployedEngineersEnterpriseAi20260731,
   anthropicReliabilityEngineering,
